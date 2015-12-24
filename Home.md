@@ -1,6 +1,6 @@
 Welcome to the quaternions wiki!
 
-*12/24/15: 
+* 12/24/15: 
     - Tested the "fast inverse square root" from Quake for norms, but the precision I could get out of it was too awful.
 
 * 12/22/15: 
